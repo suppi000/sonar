@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/sup000/sonar.git'
+                    url: 'https://github.com/suppi000/sonar.git'
             }
         }
 
